@@ -1,4 +1,4 @@
-![MasterHead](https://github.com/asimkaka-coder/asimkaka-coder/blob/main/Asim(2).png)
+![MasterHead](https://github.com/asimkaka-coder/asimkaka-coder/blob/main/new_banner_2027.png)
 
 <h1 align="center">Hi 👋, I'm ASIM</h1>
 <h3 align="center">A lazy passionate Android Developer</h3>

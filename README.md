@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/asim-latif0"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://asimkaka-coder.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-58D61B?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://asimlatif.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-58D61B?style=for-the-badge" alt="Portfolio"></a>
   <a href="mailto:asimxlatif@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
